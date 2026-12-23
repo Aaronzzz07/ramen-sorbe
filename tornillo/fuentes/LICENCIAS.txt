@@ -1,0 +1,6 @@
+Fuentes incluidas, ambas con licencia SIL Open Font License 1.1 (https://openfontlicense.org):
+
+Jersey 15 - Copyright The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
+Rubik     - Copyright The Rubik Project Authors (https://github.com/googlefonts/rubik)
+
+Archivos .woff2 tomados sin modificar de los paquetes @fontsource/jersey-15 y @fontsource/rubik.
