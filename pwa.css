@@ -1,0 +1,8 @@
+/* Solo para la app de iPhone */
+@media (display-mode: standalone) { html, body { height: 100vh; } }
+.plat { display: none; }
+#intro:has(#instalar) .title { visibility: hidden; }
+#instalar { position: absolute; z-index: 3; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); margin: 0 auto; max-width: 460px; background: #fffaf0; color: #2a120c; border-radius: 18px; padding: 18px 20px 16px; box-shadow: 0 8px 0 rgba(70, 5, 0, .5); }
+#instalar h2 { font: 24px/1.15 'Dela Gothic One', sans-serif; margin: 0 0 8px; }
+#instalar ol { margin: 0 0 12px; padding-left: 22px; font-weight: 700; line-height: 1.45; } #instalar li { padding: 2px 0; } #instalar svg { display: inline-block; vertical-align: -5px; width: 22px; height: 22px; fill: none; stroke: #1b57c9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#instalar button { min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }

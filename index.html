@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ramen Sorbe</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c2251c">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ramen Sorbe">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="icon" type="image/png" href="iconos/icono-192.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="iconos/arranque-375x667%402.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-375x812%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-390x844%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-393x852%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-402x874%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-414x736%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="iconos/arranque-414x896%402.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-414x896%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-420x912%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-428x926%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-430x932%403.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="iconos/arranque-440x956%403.png">
+<link rel="stylesheet" href="fuentes.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="pwa.css">
+</head>
+<body>
+<div id="app" inert>
+  <header>
+    <button id="home" class="logo" title="Volver a la portada">Sorbe</button>
+    <nav id="stations" aria-label="Estaciones de cocina"></nav>
+    <div id="menu"></div>
+  </header>
+  <main id="stage">
+    <canvas id="cv" aria-label="Mesa de cocina vista desde arriba"></canvas>
+    <div id="toolsL" class="tools" role="toolbar" aria-label="Herramientas"></div>
+    <div id="toolsR" class="tools" role="toolbar" aria-label="Edición"></div>
+    <button id="ticket" hidden></button>
+    <div id="bar" hidden></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <aside id="panel" aria-label="Panel de la estación"></aside>
+</div>
+
+<section id="intro">
+  <div class="rays"></div>
+  <div class="hero"><canvas id="heroBowl" width="1400" height="1400" aria-hidden="true"></canvas></div>
+  <div class="title">
+    <div class="nobori" lang="ja" aria-hidden="true">ラーメン</div>
+    <div>
+      <h1>Sorbe</h1>
+      <p>Una olla, una plancha, un soplete y casi trescientos ingredientes. Qué es un ramen lo decides tú.</p>
+      <div class="go">
+        <button id="goFree" class="big">Cocinar a mi aire</button>
+        <button id="goClients" class="big alt">Atender la barra</button>
+      </div>
+      <button id="goOn" class="link" hidden>Seguir con el ramen que dejé a medias</button>
+    </div>
+  </div>
+</section>
+
+<dialog id="dlg"><div id="dlgBody"></div></dialog>
+
+<script src="pwa.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/pantry-1.js"></script>
+<script src="js/pantry-2.js"></script>
+<script src="js/pantry-3.js"></script>
+<script src="js/bowl.js"></script>
+<script src="js/content.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/kitchen.js"></script>
+<script src="js/play.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
